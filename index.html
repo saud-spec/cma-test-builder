@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CMA Test Builder Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style id="app-css">
+/* VOICE: plain, believable new-home builder listing page, used as a test fixture.
+   IDEA: a builder's community page with plan cards and quick move-in cards, like the real sites we validate.
+   PICTURE: the listing itself; editor opens below for the owner only.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c accent; Sofia Sans Condensed + Instrument Sans.
+   LAYOUT: header band, community facts, Plans grid, Quick Move-In grid, footer note. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#141414,#f3eee9);--mute:light-dark(#5b5b5b,#b9b0a8);--line:light-dark(#e3e3e3,#3a302b);--card:light-dark(#fafafa,#1c1512);--acc:light-dark(#e23d10,#ff6a3d);--acc2:light-dark(#fff1ec,#2a1610)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--acc);color:#fff;padding-block:clamp(28px,5vw,72px)}
+.brand{font:800 15px/1 "Sofia Sans Condensed",sans-serif;letter-spacing:.02em;opacity:.9}
+h1{font:800 clamp(34px,6vw,52px)/1.05 "Sofia Sans Condensed",sans-serif;margin:.35em 0 .2em;text-wrap:balance}
+h2{font:800 clamp(26px,4vw,34px)/1.1 "Sofia Sans Condensed",sans-serif;margin:0 0 4px}
+.sub{font-size:17px;max-width:62ch;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px;font-weight:600}
+.count{color:var(--mute);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.badge{align-self:flex-start;font-size:13px;font-weight:700;background:var(--acc2);color:var(--acc);padding:3px 9px;border-radius:99px}
+.card h3{margin:2px 0 0;font:700 21px/1.2 "Instrument Sans",sans-serif}
+.meta{color:var(--mute);font-size:15px;margin:0}
+.specs{margin:0;font-size:15px}
+.price{font-weight:700;font-size:19px;margin:4px 0 0}.was{text-decoration:line-through;color:var(--mute);font-weight:400;font-size:15px;margin-left:8px}
+.note{font-size:14px;color:var(--mute);margin:0}
+.empty{color:var(--mute);border:1px dashed var(--line);border-radius:10px;padding:20px}
+footer.band{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style></head><body>
+<main id="listing"><header class="band"><div class="wrap"><div class="brand">Test Builder Homes</div><h1>Test Meadows</h1><p class="sub">A fictional community used to test the CMA reader. Not a real builder or real homes.</p><div class="facts"><span>Celina, Texas</span><span>4 plans</span><span>4 quick move-in homes</span></div></div></header><section class="band" id="plans"><div class="wrap"><h2>Plans</h2><p class="count">4 plans available</p><div class="grid"><article class="card plan"><h3>Alder</h3><p class="meta">Celina, Texas, Test Meadows · Single Family</p><p class="specs">3 Beds | 2 Baths</p><p class="specs">1,868 Sq. Ft. | 2 Car Garage | 1 Story | Homesite: 50'</p><p class="price">Starting from $374,990</p></article><article class="card plan"><h3>Birch</h3><p class="meta">Celina, Texas, Test Meadows · Single Family</p><p class="specs">3 Beds | 2 Baths | 1 Half Bath</p><p class="specs">2,305 - 2,309 Sq. Ft. | 2 Car Garage | 1 Story | Homesite: 50'</p><p class="price">Starting from $402,990</p></article><article class="card plan"><h3>Cedar</h3><p class="meta">Celina, Texas, Test Meadows · Single Family</p><p class="specs">4 Beds | 3 Baths | 1 Half Bath</p><p class="specs">3,210 Sq. Ft. | 2 - 3 Car Garage | 2 Stories | Homesite: 60'</p><p class="price">Starting from $481,990</p></article><article class="card plan"><h3>Dogwood</h3><p class="meta">Celina, Texas, Test Meadows · Single Family</p><p class="specs">5 Beds | 4 Baths | 1 Half Bath</p><p class="specs">3,708 Sq. Ft. | 3 Car Garage | 2 Stories | Homesite: 60'</p><p class="price">Starting from $557,990</p></article></div></div></section><section class="band" id="homes"><div class="wrap"><h2>Quick Move-In Homes</h2><p class="count">4 homes available</p><div class="grid"><article class="card home"><span class="badge">Ready Now</span><h3>101 Test Lane</h3><p class="meta">Alder Floorplan | Single Family</p><p class="specs">3 Beds | 2 Baths</p><p class="specs">1,868 Sq. Ft. | 2 Car Garage | 1 Story | Homesite: 50'</p><p class="price">$359,990<span class="was">$366,990</span></p></article><article class="card home"><span class="badge">Ready February 2027</span><h3>105 Test Lane</h3><p class="meta">Birch Floorplan | Single Family</p><p class="specs">3 Beds | 2 Baths | 1 Half Bath</p><p class="specs">2,305 Sq. Ft. | 2 Car Garage | 1 Story | Homesite: 50'</p><p class="price">$427,167</p></article><article class="card home"><span class="badge">Under Contract</span><h3>109 Test Lane</h3><p class="meta">Cedar Floorplan | Single Family</p><p class="specs">4 Beds | 3 Baths | 1 Half Bath</p><p class="specs">3,210 Sq. Ft. | 2 Car Garage | 2 Stories | Homesite: 60'</p><p class="price">$509,432</p></article><article class="card home"><span class="badge">Sold</span><h3>113 Test Lane</h3><p class="meta">Dogwood Floorplan | Single Family</p><p class="specs">5 Beds | 4 Baths | 1 Half Bath</p><p class="specs">3,720 Sq. Ft. | 3 Car Garage | 2 Stories | Homesite: 60'</p><p class="price">$593,786</p></article></div></div></section><footer class="band"><div class="wrap">Test page for the Pacesetter CMA reader. Test Builder Homes is fictional; prices and homes are made up.</div></footer></main>
+</body></html>
