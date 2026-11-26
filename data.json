@@ -1,0 +1,105 @@
+{
+ "community": {
+  "builder": "Test Builder Homes",
+  "name": "Test Meadows",
+  "city": "Celina, Texas",
+  "intro": "A fictional community used to test the CMA reader. Not a real builder or real homes."
+ },
+ "plans": [
+  {
+   "name": "Birch",
+   "price": "$402,990",
+   "sqft": "2,305 - 2,309",
+   "beds": "3",
+   "baths": "2",
+   "half": "1",
+   "garage": "2",
+   "stories": "1",
+   "lot": "50'",
+   "note": ""
+  },
+  {
+   "name": "Cedar",
+   "price": "$481,990",
+   "sqft": "3,210",
+   "beds": "4",
+   "baths": "3",
+   "half": "1",
+   "garage": "2 - 3",
+   "stories": "2",
+   "lot": "60'",
+   "note": ""
+  },
+  {
+   "name": "Dogwood",
+   "price": "$557,990",
+   "sqft": "3,708",
+   "beds": "5",
+   "baths": "4",
+   "half": "1",
+   "garage": "3",
+   "stories": "2",
+   "lot": "60'",
+   "note": ""
+  }
+ ],
+ "homes": [
+  {
+   "address": "101 Test Lane",
+   "plan": "Alder",
+   "price": "$359,990",
+   "was": "$366,990",
+   "sqft": "1,868",
+   "beds": "3",
+   "baths": "2",
+   "half": "",
+   "garage": "2",
+   "stories": "1",
+   "lot": "50'",
+   "status": "Ready Now"
+  },
+  {
+   "address": "105 Test Lane",
+   "plan": "Birch",
+   "price": "$427,167",
+   "was": "",
+   "sqft": "2,305",
+   "beds": "3",
+   "baths": "2",
+   "half": "1",
+   "garage": "2",
+   "stories": "1",
+   "lot": "50'",
+   "status": "Ready February 2027"
+  },
+  {
+   "address": "109 Test Lane",
+   "plan": "Cedar",
+   "price": "$509,432",
+   "was": "",
+   "sqft": "3,210",
+   "beds": "4",
+   "baths": "3",
+   "half": "1",
+   "garage": "2",
+   "stories": "2",
+   "lot": "60'",
+   "status": "Under Contract"
+  },
+  {
+   "address": "113 Test Lane",
+   "plan": "Dogwood",
+   "price": "$593,786",
+   "was": "",
+   "sqft": "3,720",
+   "beds": "5",
+   "baths": "4",
+   "half": "1",
+   "garage": "3",
+   "stories": "2",
+   "lot": "60'",
+   "status": "Sold"
+  }
+ ],
+ "saved": "2026-11-26 19:40 UTC"
+}
